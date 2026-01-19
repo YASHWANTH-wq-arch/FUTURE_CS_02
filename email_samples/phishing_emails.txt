@@ -1,0 +1,120 @@
+=== PHISHING EMAIL 1 ===
+From: noreply@bank-security-verify.com
+Subject: URGENT: Verify Your Account - Unusual Activity Detected
+Body:
+Dear Valued Customer,
+
+We detected unusual activity on your account. Your account has been temporarily SUSPENDED for security reasons.
+
+To reactivate your account immediately, please verify your credentials by clicking the link below:
+
+[Click here to verify account](http://192.168.1.100/bank/verify)
+
+You must complete this within 24 hours or your account will be permanently closed.
+
+Please provide:
+- Username
+- Password
+- Credit card number
+- CVV
+
+Best regards,
+Bank Security Team
+
+Links: http://192.168.1.100/bank/verify
+
+---
+
+=== PHISHING EMAIL 2 ===
+From: admin@amaz0n-orders.com
+Subject: Confirm Your Amazon Payment - Action Required Now
+Body:
+Hello,
+
+Your recent Amazon order could not be processed due to a payment issue.
+
+Update your payment information immediately:
+[Verify Payment](http://bit.ly/amazon-payment-update)
+
+Suspicious activity detected on your account. Confirm your identity now by updating:
+- Card details
+- Expiration date
+- CVV
+- Billing address
+
+DO NOT IGNORE THIS EMAIL - Your account may be suspended.
+
+Amazon Security
+
+Links: http://bit.ly/amazon-payment-update
+
+---
+
+=== PHISHING EMAIL 3 ===
+From: support@paypa1.com
+Subject: PayPal Account Locked - Immediate Verification Required
+Body:
+Dear PayPal Member,
+
+Your PayPal account has been locked due to suspicious signin activity.
+
+To unlock your account, please verify your information:
+[http://real-paypal.com@paypa1-security.net/verify](http://real-paypal.com@paypa1-security.net/verify)
+
+Verify immediately:
+- Email address
+- Password
+- Social Security Number
+- Bank account details
+
+Failure to comply will result in permanent account termination.
+
+PayPal Security Team
+
+Links: http://real-paypal.com@paypa1-security.net/verify
+
+---
+
+=== PHISHING EMAIL 4 ===
+From: noreply@microsoft-account.com
+Subject: Your Microsoft Account Requires Immediate Action
+Body:
+Hello,
+
+We've detected an unauthorized login attempt on your Microsoft account from Russia.
+
+Secure your account now: http://tinyurl.com/microsoft-verify
+
+Please confirm:
+- Your password
+- Security questions
+- Personal ID number
+
+Act now to prevent account compromise!
+
+Microsoft Account Team
+
+Links: http://tinyurl.com/microsoft-verify
+
+---
+
+=== PHISHING EMAIL 5 ===
+From: billing@apple-id-services.com
+Subject: Your Apple ID Payment Failed - Update Required
+Body:
+Your recent purchase on the App Store failed due to an expired payment method.
+
+Update your payment information now: [Click here](http://192.168.50.5/apple/billing)
+
+Please provide:
+- Full name
+- Apple ID password
+- Credit card number
+- Expiration date
+- CVV number
+
+This requires immediate attention or your account will be disabled.
+
+Apple Billing Support
+
+Links: http://192.168.50.5/apple/billing

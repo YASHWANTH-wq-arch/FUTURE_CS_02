@@ -1,0 +1,107 @@
+=== SAFE EMAIL 1 ===
+From: support@amazon.com
+Subject: Your Amazon Order #123-4567890-1234567 Confirmation
+Body:
+Hello Yashwanth,
+
+Thank you for your order! We're getting it ready for shipment.
+
+Order Details:
+- Order Number: 123-4567890-1234567
+- Item: Cybersecurity Book
+- Delivery Date: January 25, 2026
+- Total: ₹499.00
+
+Track your package: https://amazon.com/orders/track/123-4567890-1234567
+
+If you have questions about your order, visit our Help section at amazon.com/help
+
+Best regards,
+Amazon.com Customer Service
+
+Links: https://amazon.com/orders/track/123-4567890-1234567
+
+---
+
+=== SAFE EMAIL 2 ===
+From: noreply@github.com
+Subject: Welcome to GitHub, yashwanthkrishna
+Body:
+Hi yashwanthkrishna,
+
+Welcome to GitHub! Your account has been created successfully.
+
+You can now:
+- Create repositories
+- Contribute to open source projects
+- Collaborate with developers worldwide
+
+Get started: https://github.com/settings/profile
+
+If you didn't create this account, please secure your email address immediately.
+
+GitHub
+
+Links: https://github.com/settings/profile
+
+---
+
+=== SAFE EMAIL 3 ===
+From: notifications@linkedin.com
+Subject: You have 2 new profile views this week
+Body:
+Hi Yashwanth,
+
+Great news! Your LinkedIn profile got 2 new views this week from recruiters at top tech companies.
+
+See who viewed your profile: https://www.linkedin.com/feed/
+
+Keep building your professional network!
+
+LinkedIn
+
+Links: https://www.linkedin.com/feed/
+
+---
+
+=== SAFE EMAIL 4 ===
+From: billing@netflix.com
+Subject: Your Monthly Netflix Billing Confirmation
+Body:
+Hello Yashwanth,
+
+Thank you for your Netflix subscription payment.
+
+Billing Details:
+- Subscription: Premium
+- Amount: ₹649.00
+- Billing Date: January 19, 2026
+- Next Billing: February 19, 2026
+
+Manage your account: https://www.netflix.com/account
+
+Your payment was processed successfully. No action required.
+
+Netflix Billing
+
+Links: https://www.netflix.com/account
+
+---
+
+=== SAFE EMAIL 5 ===
+From: no-reply@coursera.org
+Subject: Certificate: Cybersecurity Fundamentals - Completed!
+Body:
+Congratulations Yashwanth!
+
+You have successfully completed the course "Cybersecurity Fundamentals".
+
+Your certificate is ready to download and share: https://coursera.org/certificates/abc123def456
+
+Share your achievement on LinkedIn and add it to your resume!
+
+View certificate: https://coursera.org/certificates/abc123def456
+
+Coursera Team
+
+Links: https://coursera.org/certificates/abc123def456

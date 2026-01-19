@@ -1,0 +1,41 @@
+[
+  {
+    "sender": "noreply@bank-security.com",
+    "subject": "URGENT: Verify your account immediately",
+    "classification": "PHISHING",
+    "risk_score": 75,
+    "indicators": [
+      "Urgency language detected: 'verify.*account'",
+      "Urgency language detected: 'immediate'",
+      "Urgency language detected: 'suspended'",
+      "Urgency language detected: 'verify.*credentials'",
+      "Sensitive information request: 'password'",
+      "Link uses IP address instead of domain: http://192.168.1.1/bank/verify"
+    ],
+    "timestamp": "2026-01-19T00:42:06.512882"
+  },
+  {
+    "sender": "support@amazon.com",
+    "subject": "Order confirmation",
+    "classification": "SAFE",
+    "risk_score": 15,
+    "indicators": [
+      "Sensitive information request: 'pin'"
+    ],
+    "timestamp": "2026-01-19T00:42:06.513504"
+  },
+  {
+    "sender": "admin@paypa1.com",
+    "subject": "Confirm Payment Information",
+    "classification": "PHISHING",
+    "risk_score": 70,
+    "indicators": [
+      "Suspicious domain with numbers: paypa1.com",
+      "Urgency language detected: 'unusual activity'",
+      "Sensitive information request: 'credit card'",
+      "Sensitive information request: 'cvv'",
+      "Shortened URL detected: http://bit.ly/verify-paypal"
+    ],
+    "timestamp": "2026-01-19T00:42:06.513622"
+  }
+]
